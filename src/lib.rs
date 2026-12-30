@@ -1,5 +1,6 @@
 #![allow(unused_imports, dead_code, clippy::field_reassign_with_default)]
 
+mod cf;
 pub mod client;
 pub mod download;
 pub mod provider;
